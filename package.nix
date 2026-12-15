@@ -42,7 +42,7 @@ in
       owner = "N00byKing";
       repo = "sm64ex";
       rev = finalAttrs.rev';
-      hash = "sha256-RqXADmeP3BYdwpSjITNgSfoZd/bHsvz2w8rysK0Uars=";
+      hash = "sha256-9pDd68XSAZI3V2HJBgbBhApFM3nzJXbZvm1uHEcVfyY=";
       # hash = lib.fakeHash;
 
       # leaveDotGit = true;
